@@ -1,0 +1,29 @@
+Paginas Amarillas de la Empresa Grupo Dia - Release Notes
+========================================================
+
+Windows Version (.NET):
+- Ejecutable: PaginasAmarillasDia
+- Framework: .NET 10.0
+- Plataforma: Windows
+
+Linux Version (Java):
+- Aplicación: Main.java
+- Plataforma: Linux/Java
+
+Documentation:
+- README.md - Descripción general
+- Guia_Usuario_ES.md - Guía en español
+- Guia_Usuario_EN.md - User guide in English
+- Guia_Usuario_EU.md - Batzokia (Basque)
+- Guia_Usuario_BCN.md - Guía en bable/asturiano
+
+Contactos incluidos:
+- Juan Pérez - Director General
+- María González - Responsable Relaciones Institucionales
+- Carlos Rodríguez - Gerente de Operaciones
+- Laura Fernández - Jefa de Comunicación
+- Pedro Sánchez - Subdirector de Marketing
+
+Sedes de Supermercados Día:
+- Oficima Central: Calle Ayala, 41, 28006 Madrid
+- Barcelona, Valencia, Sevilla
