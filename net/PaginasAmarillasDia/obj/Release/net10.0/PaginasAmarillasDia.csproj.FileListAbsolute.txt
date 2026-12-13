@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/bin/Release/net10.0/PaginasAmarillasDia
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/bin/Release/net10.0/PaginasAmarillasDia.deps.json
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/bin/Release/net10.0/PaginasAmarillasDia.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/bin/Release/net10.0/PaginasAmarillasDia.dll
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/bin/Release/net10.0/PaginasAmarillasDia.pdb
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/obj/Release/net10.0/PaginasAmarillasDia.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/obj/Release/net10.0/PaginasAmarillasDia.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/obj/Release/net10.0/PaginasAmarillasDia.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/obj/Release/net10.0/PaginasAmarillasDia.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/obj/Release/net10.0/PaginasAmarillasDia.dll
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/obj/Release/net10.0/refint/PaginasAmarillasDia.dll
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/obj/Release/net10.0/PaginasAmarillasDia.pdb
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/obj/Release/net10.0/PaginasAmarillasDia.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_dia/net/PaginasAmarillasDia/obj/Release/net10.0/ref/PaginasAmarillasDia.dll
